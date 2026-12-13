@@ -4,7 +4,7 @@
 
 ## Descargá el pack
 
-**Descarga pendiente de publicación.** El manual ya está disponible; el archivo ZIP se agregará aquí cuando termine la carga.
+👉 **[DESCARGAR PACK COMPLETO](https://github.com/tachiduboscqdiaz/pack-skills-contenido/raw/refs/heads/main/Pack-Skills-Contenido-Anuncios-Sil-Duboscq.zip)**
 
 Descargalo sin necesidad de tener cuenta en GitHub. Descomprimí el archivo exterior. Dentro está `INSTALAR-PACK-COMPLETO.zip`: dejá ese ZIP comprimido para importarlo en tu IA.
 
